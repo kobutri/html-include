@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Overview | html-include</title>
+  </head>
+  <body>
+    <div data-include="header.html"></div>
+    <main>
+      <section>
+        <h2>Project Overview</h2>
+        <p>
+          This page shows how a small include system can keep repeated page sections in one
+          place while still serving plain HTML files.
+        </p>
+        <p>
+          The header and footer are fetched at runtime, which lets you update shared layout
+          content once and reuse it across every page in the site.
+        </p>
+      </section>
+
+      <section>
+        <h3>Why this approach works</h3>
+        <ul>
+          <li>Shared markup stays in dedicated files.</li>
+          <li>Each page remains simple and readable.</li>
+          <li>No framework is required for basic reuse.</li>
+        </ul>
+      </section>
+    </main>
+    <div data-include="footer.html"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

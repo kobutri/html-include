@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Examples | html-include</title>
+  </head>
+  <body>
+    <div data-include="header.html"></div>
+    <main>
+      <section>
+        <h2>Example Uses</h2>
+        <p>
+          These are typical places where HTML includes help reduce duplication in static
+          projects.
+        </p>
+        <ul>
+          <li>Shared navigation across marketing pages.</li>
+          <li>Reusable callout banners or notices.</li>
+          <li>Common footers, legal text, and contact details.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h3>Sample workflow</h3>
+        <p>
+          Create one reusable partial, reference it with a data attribute, and let the page
+          loader swap the placeholder for the fetched markup.
+        </p>
+      </section>
+    </main>
+    <div data-include="footer.html"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
